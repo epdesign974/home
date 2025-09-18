@@ -1,0 +1,20 @@
+# Fichier robots.txt pour https://design-ep.com/
+
+# Indiquer aux moteurs de recherche de respecter les règles suivantes
+User-agent: *
+
+# Bloquer l'accès à certains répertoires
+Disallow: /admin/      # Bloquer le répertoire admin
+Disallow: /cgi-bin/    # Bloquer le répertoire cgi-bin
+Disallow: /private/     # Bloquer tout contenu sensible ou privé
+Disallow: /onlinepartner/ # Bloquer le répertoire onlinepartner
+Disallow: /ecrano/ # Bloquer le répertoire ecrano
+Disallow: /Alloparkform/ # Bloquer le répertoire alloparkform
+
+# Autoriser l'accès aux fichiers CSS et JS
+Allow: /css/           # Autoriser l'accès aux fichiers CSS
+Allow: /js/            # Autoriser l'accès aux fichiers JavaScript
+Allow: /images/        # Autoriser l'accès aux images
+
+# Spécifier le sitemap pour aider à l'indexation
+Sitemap: https://design-ep.com/sitemap.xml
